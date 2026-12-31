@@ -92,24 +92,7 @@ export default function HeroSection({
                 <span className="hero-banner-eyebrow">{current.eyebrow}</span>
 
                 <h1 className="hero-banner-title">
-                  <span className="hero-brush-wrap">
-                    {current.highlightWord}
-                    <svg
-                      viewBox="0 0 260 22"
-                      preserveAspectRatio="none"
-                      className="hero-brush-svg"
-                      aria-hidden="true"
-                    >
-                      <path
-                        d="M3 14 C 58 6, 148 5, 257 12"
-                        fill="none"
-                        stroke="#f6c433"
-                        strokeWidth="6"
-                        strokeLinecap="round"
-                      />
-                    </svg>
-                  </span>{" "}
-                  {current.headlineRest}
+                  {current.highlightWord} {current.headlineRest}
                 </h1>
 
                 <p className="hero-banner-subtitle">{current.subtitle}</p>
